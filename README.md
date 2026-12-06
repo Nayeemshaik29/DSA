@@ -1,5 +1,7 @@
 # DSA Notes 📒
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="DSA Notes banner"/></p>
+
 > Concise PDF notes on core **Data Structures**, written while preparing for coding interviews.
 
 ![Topic](https://img.shields.io/badge/topic-data%20structures-blue)
