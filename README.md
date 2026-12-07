@@ -1,24 +1,24 @@
-# DSA Notes 📒
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="DSA Notes: two PDF notes, LinkedList and Stack, drop onto a stack.">
+  </picture>
+</p>
 
-<p align="center"><img src="docs/banner.svg" width="100%" alt="DSA Notes banner"/></p>
+Study notes on data structures, saved as PDFs.
 
-> Concise PDF notes on core **Data Structures**, written while preparing for coding interviews.
+![Format](https://img.shields.io/badge/format-PDF-33261C?labelColor=33261C&color=8AB4F8)
+![Topics](https://img.shields.io/badge/topics-LinkedList_and_Stack-33261C?labelColor=33261C&color=F28482)
 
-![Topic](https://img.shields.io/badge/topic-data%20structures-blue)
-![Format](https://img.shields.io/badge/format-PDF-red)
+| Note | Pages | Topic |
+|---|---|---|
+| [LinkedList.pdf](LinkedList.pdf) | about 23 | Linked lists |
+| [Stack.pdf](Stack.pdf) | about 22 | Stacks |
 
-| Note | Topic |
-|---|---|
-| [LinkedList.pdf](LinkedList.pdf) | Linked list concepts and operations |
-| [Stack.pdf](Stack.pdf) | Stack concepts and operations |
+Practice code for these topics is in [Interview-DSA-Playbook](https://github.com/Nayeemshaik29/Interview-DSA-Playbook) and [DSA_BLIND_75](https://github.com/Nayeemshaik29/DSA_BLIND_75).
 
-## 🔗 Practice code
+## Author
 
-| Repo | What |
-|---|---|
-| [Interview-DSA-Playbook](https://github.com/Nayeemshaik29/Interview-DSA-Playbook) | Pattern-based Java solutions |
-| [DSA_BLIND_75](https://github.com/Nayeemshaik29/DSA_BLIND_75) | Blind 75 problem solutions |
-
----
-
-<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
